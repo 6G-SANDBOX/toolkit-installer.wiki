@@ -13,4 +13,4 @@ The configuration should look like this:
 
 The required permission to enable is:
 
-**Contents**: read and write
+- **Contents**: read and write
