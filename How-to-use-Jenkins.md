@@ -32,4 +32,4 @@ Once the pipeline has been cloned, you can proceed to deploy components by follo
   - `SITES_URL`: 6G-Sandbox-Sites repository HTTP URL.
   - `SITES_BRANCH`: you can specify a branch, commit or tag of 6G-Sandbox-Sites with your platform. Valid inputs can be refs/heads/<branchName>, refs/tags/<tagName> or <commitId>.
   - `DEBUG`: flag for debug your component.
-  - `FILE`:
+  - `FILE`: file in yaml format in which you must indicate the mandatory fields specified in the input section of the [public.yaml](https://github.com/6G-SANDBOX/6G-Library/blob/main/.dummy_component/.tnlcm/public.yaml) file of the component in the 6G-Library.
