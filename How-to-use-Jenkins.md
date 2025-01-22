@@ -1,4 +1,4 @@
-# How to login
+## How to login
 
 The jenkins server is enabled on port 8080 of the machine on which it is deployed.
 
@@ -6,7 +6,7 @@ To access it, the credentials provided at the time of deploying the toolkit are 
 
 Once you access the Jenkins dashboard you will see two main pipelines which are `TN_DEPLOY` and `TN_DESTROY`. There may be more pipelines, but the main ones are these two.
 
-# How to clone pipeline
+## How to clone pipeline
 
 Create your own pipeline to test your components. It is achieved by cloning the `TN_DEPLOY` pipeline. The steps to follow are:
 
@@ -16,7 +16,7 @@ Create your own pipeline to test your components. It is achieved by cloning the 
 - Select ok.
 - In the configuration section do **not touch anything** and select save.
 
-# How to deploy component
+## How to deploy component
 
 Once the pipeline has been cloned, you can proceed to deploy components by following these steps:
 
@@ -34,7 +34,7 @@ Once the pipeline has been cloned, you can proceed to deploy components by follo
   - `DEBUG`: flag for debug your component.
   - `FILE`: file in yaml format in which you must indicate the mandatory fields specified in the input section of the [public.yaml](https://github.com/6G-SANDBOX/6G-Library/blob/main/.dummy_component/.tnlcm/public.yaml) file of the component in the 6G-Library.
 
-# Example
+## Example
 
 In this example I am going to show how to deploy the [ELCM](https://github.com/6G-SANDBOX/6G-Library/tree/main/elcm) component of the 6G-Library:
 
